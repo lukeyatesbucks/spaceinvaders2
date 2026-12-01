@@ -28,6 +28,8 @@ class Player:
         if keys[pygame.K_RIGHT] and self.x < self.game_width - self.width - 5:
             self.x += self.speed
 
+    # shooty code goes here
+    
     def draw(self, surface):
         """Render the packed bitmask sprite onto the canvas bit by bit."""
         for row_index, row_val in enumerate(self.sprite):
